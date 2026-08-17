@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1f1f1f;
+  color: white;
+}
+
+.app {
+  width: 1000px;
+  min-height: 700px;
+  margin: 80px auto;
+  background-color: black;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  height: 50px;
+  border-bottom: 1px solid #555;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 25px;
+
+  font-size: 14px;
+}
+
+header div {
+  display: flex;
+  gap: 30px;
+}
+
+/* ================= LOGIN ================= */
+
+.login-container {
+  width: 550px;
+  margin: 70px auto;
+}
+
+.login-container h1 {
+  font-size: 36px;
+  font-weight: normal;
+  margin: 0 0 40px;
+}
+
+.login-container label {
+  display: block;
+
+  font-size: 14px;
+
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.login-container input {
+  width: 100%;
+  height: 40px;
+
+  background-color: black;
+  color: white;
+
+  border: none;
+  border-bottom: 1px solid #777;
+
+  outline: none;
+
+  font-size: 17px;
+}
+
+.login-container button {
+  width: 100px;
+  height: 38px;
+
+  margin-top: 30px;
+
+  background-color: white;
+  color: black;
+
+  border: none;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #ddd;
+}
+
+.login-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ================= ERROR ================= */
+
+.error {
+  color: #ff3333;
+
+  font-size: 14px;
+
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+/* ================= LOADING ================= */
+
+.loading {
+  text-align: center;
+
+  margin-top: 150px;
+
+  font-size: 20px;
+}
+
+/* ================= PROFILE ================= */
+
+.profile-container {
+  padding: 50px 60px;
+}
+
+.profile-container h1 {
+  font-size: 36px;
+  font-weight: normal;
+
+  margin: 0 0 35px;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-info p {
+  margin: 0 0 20px;
+
+  font-size: 18px;
+}
+
+.profile-info p span {
+  margin-right: 12px;
+}
+
+.logout-button {
+  width: 100px;
+  height: 38px;
+
+  margin-top: 15px;
+
+  background-color: white;
+  color: black;
+
+  border: none;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #ddd;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1050px) {
+  .app {
+    width: 95%;
+    margin: 50px auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .login-container {
+    width: 80%;
+  }
+
+  .login-container h1,
+  .profile-container h1 {
+    font-size: 28px;
+  }
+
+  .profile-container {
+    padding: 30px;
+  }
+
+  .profile-info p {
+    font-size: 14px;
+  }
+}
