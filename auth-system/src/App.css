@@ -1,0 +1,113 @@
+.page {
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+  padding: 40px;
+}
+
+.signup-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 50px auto;
+}
+
+.signup-container h1 {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 35px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px 0;
+  background: transparent;
+  color: #fff;
+  border: none;
+  border-bottom: 1px solid #555;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-bottom-color: #fff;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 30px;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.error {
+  color: #ff3333;
+  font-size: 12px;
+}
+
+.success {
+  color: #00ff00;
+  font-size: 12px;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.profile-container h1 {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.profile-info {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.profile-info p {
+  margin: 8px 0;
+}
+
+.profile-info strong {
+  font-weight: 400;
+}
+
+.header {
+  height: 50px;
+  padding: 0 20px;
+  background: #000;
+  color: #fff;
+  border-bottom: 1px solid #333;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}
